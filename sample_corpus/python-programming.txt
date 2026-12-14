@@ -1,0 +1,2 @@
+Python Programming Basics
+Python is a readable, general purpose programming language. Python code uses indentation instead of braces to define blocks. Beginners like Python because simple programs stay short, while experienced developers use Python for web servers, data analysis, automation scripts and machine learning. The Python standard library includes modules for files, networking, testing and much more, so many programs need no third party packages at all.

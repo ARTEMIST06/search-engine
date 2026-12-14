@@ -1,0 +1,2 @@
+Machine Learning in Practice
+Machine learning systems learn patterns from data instead of following hand written rules. A typical workflow splits data into training and test sets, trains a model, and measures accuracy on data the model has never seen. Overfitting happens when a model memorises the training data and fails to generalise. Python libraries make experimentation fast, but careful evaluation matters more than fancy algorithms.

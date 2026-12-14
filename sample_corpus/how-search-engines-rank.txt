@@ -1,0 +1,2 @@
+How Search Engines Rank Results
+A search engine first crawls pages, then builds an inverted index that maps each word to the documents containing it. At query time the ranking function scores only documents that contain a query term. BM25 is a classic ranking function: it rewards documents where query terms appear often, rewards rare terms more than common ones through inverse document frequency, and normalises for document length so long pages do not win just by being long.

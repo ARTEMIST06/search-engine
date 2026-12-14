@@ -1,0 +1,2 @@
+Web Crawling and Politeness
+A web crawler downloads pages and follows links to discover new pages. A polite crawler respects the robots exclusion protocol, waits between requests to the same host, identifies itself with a user agent string, and limits how many pages it fetches. Crawlers should stay on one domain unless there is a good reason to follow external links, and they must handle timeouts, redirects and non HTML content gracefully.
